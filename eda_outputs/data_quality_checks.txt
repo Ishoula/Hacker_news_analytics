@@ -1,0 +1,11 @@
+Data-quality checks:
+Missing values per column:
+Rank        0
+Title       0
+URL         0
+Votes       0
+Comments    0
+Duplicated rows: 0
+Stories with zero votes: 1
+Stories with zero comments: 2
+Top-10 stories below median votes: 7

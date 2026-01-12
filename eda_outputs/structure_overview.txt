@@ -1,0 +1,19 @@
+Dataset shape: (30, 5)
+
+Column dtypes and non-null counts:
+<class 'pandas.core.frame.DataFrame'>
+RangeIndex: 30 entries, 0 to 29
+Data columns (total 5 columns):
+ #   Column    Non-Null Count  Dtype 
+---  ------    --------------  ----- 
+ 0   Rank      30 non-null     int64 
+ 1   Title     30 non-null     object
+ 2   URL       30 non-null     object
+ 3   Votes     30 non-null     int64 
+ 4   Comments  30 non-null     int64 
+dtypes: int64(3), object(2)
+memory usage: 1.3+ KB
+
+Numeric summary saved to numeric_summary.csv
+Spearman correlation saved to spearman_correlation.csv
+Top 5 stories by votes saved to top5_by_votes.csv
